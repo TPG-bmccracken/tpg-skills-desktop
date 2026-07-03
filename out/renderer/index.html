@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      Content Security Policy. 'unsafe-inline' for styles supports Vite/HMR and
+      inline component styles; connect-src allows the dev-server websocket. The
+      renderer never talks to the network directly — all backend traffic goes
+      through the preload bridge to the main process — so no remote origins are
+      allowed here.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' ws:"
+    />
+    <title>TPG Skills</title>
+    <script type="module" crossorigin src="./assets/index-CJxaA45j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-7aXAxTo7.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
